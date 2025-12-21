@@ -6,7 +6,7 @@ This Inventory Application allows users to manage categories and items for a sto
 It supports full CRUD (Create, Read, Update, Delete) operations for both categories and items through a web interface. 
 The Odin Project
 
-## 🎨 Live preview
+## 🎨 Live preview  ( Non-reponsive)
 The server will take a few second to start as it'is deployed on free plan (Le serveur prendra un peu de temps pour demarer car l'app est deploye sur un plan gratuit de Render).
 [See the apllication (Voir l'application)](https://shopy-items-inventory.onrender.com/)
 
